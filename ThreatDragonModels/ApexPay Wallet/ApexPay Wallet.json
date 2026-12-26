@@ -21,7 +21,120 @@
         "placeholder": "New STRIDE diagram description",
         "thumbnail": "./public/content/images/thumbnail.stride.jpg",
         "version": "2.6.2",
-        "cells": []
+        "cells": [
+          {
+            "position": {
+              "x": 130,
+              "y": -110
+            },
+            "size": {
+              "width": 270,
+              "height": 60
+            },
+            "attrs": {
+              "label": {
+                "text": "Internet (Untrusted)"
+              }
+            },
+            "visible": true,
+            "shape": "trust-boundary-box",
+            "id": "c2b8eded-da61-473b-aa39-9afd86d4790c",
+            "zIndex": -1,
+            "data": {
+              "type": "tm.BoundaryBox",
+              "name": "Internet (Untrusted)",
+              "description": "",
+              "isTrustBoundary": true,
+              "hasOpenThreats": false,
+              "crossingFlows": [],
+              "containedElements": []
+            }
+          },
+          {
+            "position": {
+              "x": 510,
+              "y": -110
+            },
+            "size": {
+              "width": 270,
+              "height": 60
+            },
+            "attrs": {
+              "label": {
+                "text": "Third Parties"
+              }
+            },
+            "visible": true,
+            "shape": "trust-boundary-box",
+            "id": "c354137e-7a8b-42d4-9dd8-e327b34e65cc",
+            "zIndex": -1,
+            "data": {
+              "type": "tm.BoundaryBox",
+              "name": "Third Parties",
+              "description": "",
+              "isTrustBoundary": true,
+              "hasOpenThreats": false,
+              "crossingFlows": [],
+              "containedElements": []
+            }
+          },
+          {
+            "position": {
+              "x": 130,
+              "y": 40
+            },
+            "size": {
+              "width": 650,
+              "height": 60
+            },
+            "attrs": {
+              "label": {
+                "text": "AWS VPC (app tier)"
+              }
+            },
+            "visible": true,
+            "shape": "trust-boundary-box",
+            "id": "2937c0cc-7b19-4f85-90f1-f3f8505e5839",
+            "zIndex": -1,
+            "data": {
+              "type": "tm.BoundaryBox",
+              "name": "AWS VPC (app tier)",
+              "description": "",
+              "isTrustBoundary": true,
+              "hasOpenThreats": false,
+              "crossingFlows": [],
+              "containedElements": []
+            }
+          },
+          {
+            "position": {
+              "x": 130,
+              "y": 190
+            },
+            "size": {
+              "width": 650,
+              "height": 60
+            },
+            "attrs": {
+              "label": {
+                "text": "Restricited Data Zone"
+              }
+            },
+            "visible": true,
+            "shape": "trust-boundary-box",
+            "id": "fa34af77-a642-4a9c-b341-30cf081675e4",
+            "zIndex": -1,
+            "data": {
+              "type": "tm.BoundaryBox",
+              "name": "Restricited Data Zone",
+              "description": "",
+              "isTrustBoundary": true,
+              "hasOpenThreats": false,
+              "crossingFlows": [],
+              "containedElements": []
+            }
+          }
+        ]
       }
     ],
     "diagramTop": 1,
