@@ -112,9 +112,9 @@
                 "52d755d4-ae0b-4e2e-a9ba-404312217cad",
                 "f62b936c-ab9d-408b-8fcf-233c99fcaaac",
                 "12f8b380-b989-4a58-a0b3-1a6a77fd5d0b",
+                "e2a7e240-46b2-4950-8957-25be4ac1bcdb",
                 "14b09e25-b289-40a1-8a12-7e14646bd68a",
-                "b39c0377-fd4d-45ff-b796-24f19eb970e7",
-                "e2a7e240-46b2-4950-8957-25be4ac1bcdb"
+                "b39c0377-fd4d-45ff-b796-24f19eb970e7"
               ],
               "containedElements": [
                 "80cfd9ca-e397-4868-a9af-6a3c6570d435",
@@ -1736,114 +1736,6 @@
                   "name": "block"
                 },
                 "sourceMarker": {
-                  "name": "block"
-                },
-                "strokeDasharray": null
-              }
-            },
-            "width": 200,
-            "height": 100,
-            "zIndex": 10,
-            "connector": "smooth",
-            "data": {
-              "type": "tm.Flow",
-              "name": "F6",
-              "description": "Bank tokens, account data",
-              "outOfScope": false,
-              "isTrustBoundary": false,
-              "reasonOutOfScope": "",
-              "hasOpenThreats": false,
-              "isBidirectional": true,
-              "isEncrypted": true,
-              "isPublicNetwork": false,
-              "protocol": "Https (TLS 1.3)",
-              "threats": [],
-              "trustBoundaryIds": [
-                "2937c0cc-7b19-4f85-90f1-f3f8505e5839"
-              ]
-            },
-            "labels": [
-              "F6"
-            ],
-            "id": "14b09e25-b289-40a1-8a12-7e14646bd68a",
-            "source": {
-              "x": 640,
-              "y": -50
-            },
-            "target": {
-              "cell": "d1a8ea69-b95b-4032-973c-8aa90f02e5e3",
-              "port": "281cc0a4-99d2-4bc3-83bb-d4900de6525b"
-            },
-            "vertices": [
-              {
-                "x": 720,
-                "y": -10
-              }
-            ]
-          },
-          {
-            "shape": "flow",
-            "attrs": {
-              "line": {
-                "stroke": "#333333",
-                "targetMarker": {
-                  "name": "block"
-                },
-                "sourceMarker": {
-                  "name": "block"
-                },
-                "strokeDasharray": null
-              }
-            },
-            "width": 200,
-            "height": 100,
-            "zIndex": 10,
-            "connector": "smooth",
-            "data": {
-              "type": "tm.Flow",
-              "name": "F7",
-              "description": "Card token, approval result",
-              "outOfScope": false,
-              "isTrustBoundary": false,
-              "reasonOutOfScope": "",
-              "hasOpenThreats": false,
-              "isBidirectional": true,
-              "isEncrypted": true,
-              "isPublicNetwork": false,
-              "protocol": "Https (TLS 1.3)",
-              "threats": [],
-              "trustBoundaryIds": [
-                "2937c0cc-7b19-4f85-90f1-f3f8505e5839"
-              ]
-            },
-            "labels": [
-              "F7"
-            ],
-            "id": "b39c0377-fd4d-45ff-b796-24f19eb970e7",
-            "source": {
-              "x": 830,
-              "y": -50
-            },
-            "target": {
-              "cell": "d1a8ea69-b95b-4032-973c-8aa90f02e5e3",
-              "port": "281cc0a4-99d2-4bc3-83bb-d4900de6525b"
-            },
-            "vertices": [
-              {
-                "x": 830,
-                "y": -10
-              }
-            ]
-          },
-          {
-            "shape": "flow",
-            "attrs": {
-              "line": {
-                "stroke": "#333333",
-                "targetMarker": {
-                  "name": "block"
-                },
-                "sourceMarker": {
                   "name": ""
                 },
                 "strokeDasharray": null
@@ -1932,6 +1824,124 @@
               "port": "f49080a8-8ca6-4245-b644-dbca11963930"
             },
             "vertices": []
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": "block"
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "F6",
+              "description": "Bank tokens, account data",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": true,
+              "isEncrypted": true,
+              "isPublicNetwork": true,
+              "protocol": "Https (TLS 1.3)",
+              "threats": [],
+              "trustBoundaryIds": [
+                "2937c0cc-7b19-4f85-90f1-f3f8505e5839"
+              ]
+            },
+            "labels": [
+              "F6"
+            ],
+            "id": "14b09e25-b289-40a1-8a12-7e14646bd68a",
+            "source": {
+              "x": 640,
+              "y": -50
+            },
+            "target": {
+              "cell": "d1a8ea69-b95b-4032-973c-8aa90f02e5e3",
+              "port": "281cc0a4-99d2-4bc3-83bb-d4900de6525b"
+            },
+            "vertices": [
+              {
+                "x": 720,
+                "y": -10
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": "block"
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "F7",
+              "description": "Card token, approval result",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": true,
+              "isEncrypted": true,
+              "isPublicNetwork": true,
+              "protocol": "Https (TLS 1.3)",
+              "threats": [],
+              "trustBoundaryIds": [
+                "2937c0cc-7b19-4f85-90f1-f3f8505e5839"
+              ]
+            },
+            "labels": [
+              "F7"
+            ],
+            "id": "b39c0377-fd4d-45ff-b796-24f19eb970e7",
+            "source": {
+              "x": 830,
+              "y": -50
+            },
+            "target": {
+              "cell": "d1a8ea69-b95b-4032-973c-8aa90f02e5e3",
+              "port": "281cc0a4-99d2-4bc3-83bb-d4900de6525b"
+            },
+            "vertices": [
+              {
+                "x": 830,
+                "y": -10
+              }
+            ],
+            "tools": {
+              "items": [
+                "boundary",
+                "button-remove",
+                "vertices",
+                "source-arrowhead",
+                "target-arrowhead"
+              ],
+              "name": null
+            }
           }
         ]
       }
